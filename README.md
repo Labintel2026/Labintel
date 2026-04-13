@@ -1,0 +1,2 @@
+# Labintel
+AI DIAGNOSTIC LAB
